@@ -1,0 +1,3 @@
+/Users/juanjosetrivinobaquero/Documents/Universidad Juancho/4° Semestre/Algóritmos en sistemas electrónicos/2_CORTE/4 entrega/build/CMakeFiles/sistema_compras.dir
+/Users/juanjosetrivinobaquero/Documents/Universidad Juancho/4° Semestre/Algóritmos en sistemas electrónicos/2_CORTE/4 entrega/build/CMakeFiles/edit_cache.dir
+/Users/juanjosetrivinobaquero/Documents/Universidad Juancho/4° Semestre/Algóritmos en sistemas electrónicos/2_CORTE/4 entrega/build/CMakeFiles/rebuild_cache.dir
